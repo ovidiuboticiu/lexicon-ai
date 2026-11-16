@@ -1,0 +1,16 @@
+# Lexiconul agenților AI
+
+> Dicționar bilingv engleză–română despre inteligența artificială și agenții AI: 409 de termeni, fiecare cu definiție, „de ce contează” și termeni înrudiți; mulți au exemplu și sursă. Autor: Ovidiu Boticiu. Textul e protejat de drepturi de autor; condițiile de reutilizare sunt în LICENSE.md.
+
+Fiecare termen are o pagină proprie, la adresa termeni/<id>.html; lista lor completă e în „Toți termenii”. Pentru un termen anume, citește pagina lui (câțiva kilobytes); pagina principală conține tot lexiconul și e mare.
+
+## Pagini
+
+- [Toți termenii](https://ovidiuboticiu.github.io/lexicon-ai/termeni/): lista termenilor, cu echivalentul românesc și legătură spre pagina fiecăruia
+- [Lexiconul complet](https://ovidiuboticiu.github.io/lexicon-ai/): toate intrările, scenariile și traseele de învățare, cu căutare
+- [Licență](https://ovidiuboticiu.github.io/lexicon-ai/LICENSE.md): condițiile de reutilizare și citare
+
+## Optional
+
+- [Sitemap](https://ovidiuboticiu.github.io/lexicon-ai/sitemap.xml): toate adresele site-ului
+- [Confidențialitate](https://ovidiuboticiu.github.io/lexicon-ai/confidentialitate.html)

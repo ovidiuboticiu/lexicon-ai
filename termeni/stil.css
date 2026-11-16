@@ -338,6 +338,8 @@ footer{max-width:980px;margin:0 auto;padding:0 22px 42px;font-size:13px;color:va
 
 /* Referințe documentare și navigare între concepte. */
 .entry-sources,.entry-related{font-size:12.5px;line-height:1.5;margin-top:10px;color:var(--muted)}
+.entry-page{display:inline-block;margin-top:10px;font-size:12.5px;color:var(--muted)}
+.entry-page::after{content:" →"}
 .entry-sources strong,.entry-related strong{font-weight:650;color:var(--text)}
 .entry-sources a,.entry-related a{text-decoration:underline;text-underline-offset:2px}
 .entry-related{padding-top:8px;border-top:1px solid var(--line)}
