@@ -3,7 +3,7 @@
 <html lang="ro">
 <head>
 <meta charset="utf-8"/>
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-7rgRIlVzw5A3vxPK+aZ/rSuBabEUZi7zoLS82dCJm7w=' 'sha256-P7tjeekiKNzsYslJ7j6Xn4BxZUKmKrBhmlf/xJOifT8=' 'sha256-iXwSHP4IAtphsyvRTTaU/+N3YGNbp3v3zAdBxADBYD8=' 'sha256-/7S48gWuucx6n0R7PRNKBuoyIC5YGWVEG6ajl56RnWE='; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"/>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-7rgRIlVzw5A3vxPK+aZ/rSuBabEUZi7zoLS82dCJm7w=' 'sha256-k/dPkkiaycqSdRxts539aAZUk/Fc0FV1ISYDKpc+pjo=' 'sha256-iXwSHP4IAtphsyvRTTaU/+N3YGNbp3v3zAdBxADBYD8=' 'sha256-/7S48gWuucx6n0R7PRNKBuoyIC5YGWVEG6ajl56RnWE='; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Lexiconul agenților AI — dicționar AI explicat în română (EN–RO) · ediția a doua</title>
 <meta content="Dicționar AI explicat în română: 409 de termeni EN–RO, de la noțiunile de bază până la agenți AI, cu exemple, trasee de învățare și scenarii. Funcționează și offline." name="description"/>
@@ -357,6 +357,13 @@ footer{max-width:980px;margin:0 auto;padding:0 22px 42px;font-size:13px;color:va
 .entry-sources,.entry-related{font-size:12.5px;line-height:1.5;margin-top:10px;color:var(--muted)}
 .entry-page{display:inline-block;margin-top:10px;font-size:12.5px;color:var(--muted)}
 .entry-page::after{content:" →"}
+#term-pop{width:calc(100% - 32px);max-width:640px;max-height:85vh;padding:0;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--text);overflow:hidden}
+#term-pop[open]{display:flex;flex-direction:column}
+#term-pop::backdrop{background:rgba(10,14,22,.5)}
+#term-pop .pop-bar{display:flex;justify-content:flex-end;padding:8px 10px;border-bottom:1px solid var(--line)}
+#term-pop .pop-close{font:inherit;font-size:15px;font-weight:650;padding:8px 14px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--text);cursor:pointer}
+#term-pop .pop-body{overflow-y:auto;overscroll-behavior:contain}
+#term-pop .entry{border:0;border-radius:0;outline:0;background:none}
 .entry-sources strong,.entry-related strong{font-weight:650;color:var(--text)}
 .entry-sources a,.entry-related a{text-decoration:underline;text-underline-offset:2px}
 .entry-related{padding-top:8px;border-top:1px solid var(--line)}
@@ -933,6 +940,7 @@ footer{max-width:980px;margin:0 auto;padding:0 22px 42px;font-size:13px;color:va
 <p>Textele lexiconului (definiții, explicații, exemple, scenarii, trasee) sunt oferite sub licența <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener noreferrer" target="_blank">CC BY-NC 4.0</a>: le poți copia și adapta în scopuri necomerciale, cu menționarea autorului (Ovidiu Boticiu), a sursei, a licenței și a eventualelor modificări. Pentru utilizare comercială este necesar acordul autorului. Codul paginii (structura, stilurile, scripturile) nu este oferit sub o licență de reutilizare: toate drepturile rezervate. Numele de produse și materialele terților rămân ale titularilor lor. <a href="https://github.com/ovidiuboticiu/lexicon-ai/blob/main/LICENSE.md" rel="noopener noreferrer" target="_blank">Textul complet al condițiilor</a>.</p>
 </details>
 </footer>
+<dialog id="term-pop" aria-labelledby="term-pop-title"><div class="pop-bar"><button type="button" class="pop-close">Închide</button></div><div class="pop-body"></div></dialog>
 <script>(() => {
   'use strict';
   const input=document.getElementById('search');
@@ -1373,15 +1381,33 @@ footer{max-width:980px;margin:0 auto;padding:0 22px 42px;font-size:13px;color:va
     else{status.textContent='Copierea nu a reușit. Poți copia adresa din bara browserului.';}
   }
   document.querySelectorAll('.copy-link').forEach(button=>button.addEventListener('click',()=>copyLink(button)));
-  // Follow concept links even while the destination entry is hidden by a prior filter.
+  // Legăturile spre alți termeni deschid termenul într-o casetă, fără să muți pagina.
+  // Caseta arată un singur termen; fără suport pentru <dialog>, legătura sare la intrare, ca înainte.
+  const pop=document.getElementById('term-pop'),popBody=pop&&pop.querySelector('.pop-body');
+  let popFrom=null;
+  function openPop(entry,link){
+    const c=entry.cloneNode(true);
+    c.removeAttribute('id');c.classList.remove('target');
+    c.querySelectorAll('.copy-link,.entry-related,.entry-sources,.entry-scenarios,.entry-course').forEach(n=>n.remove());
+    c.querySelectorAll('a.term-crosslink').forEach(a=>{const t=document.createElement('span');t.textContent=a.textContent;a.replaceWith(t);});
+    c.querySelectorAll('[id]').forEach(n=>n.removeAttribute('id'));
+    const h=c.querySelector('h3');if(h)h.id='term-pop-title';
+    popBody.replaceChildren(c);popFrom=link;pop.showModal();popBody.scrollTop=0;
+  }
+  if(pop){
+    pop.querySelector('.pop-close').addEventListener('click',()=>pop.close());
+    pop.addEventListener('click',ev=>{if(ev.target===pop)pop.close();});
+    pop.addEventListener('close',()=>{if(popFrom)popFrom.focus({preventScroll:true});popFrom=null;});
+  }
   document.addEventListener('click',ev=>{
     const link=ev.target.closest('a.term-crosslink[href^="#"]');
-    if(!link)return;
+    if(!link||link.closest('#term-pop'))return;
     let id;try{id=decodeURIComponent(link.getAttribute('href').slice(1));}catch(_){return;}
     const target=resolveId(id);
     const entry=target?.classList.contains('entry')?target:target?.closest('.entry');
     if(!entry)return;
     ev.preventDefault();
+    if(pop&&typeof pop.showModal==='function'){openPop(entry,link);return;}
     input.value='';applyFilter();suggestionsVisible(false);
     jumpTo(entry,'');
   });
