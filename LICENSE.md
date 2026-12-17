@@ -46,7 +46,7 @@ Repository-ul public permite consultarea sursei și utilizarea site-ului public;
 
 Numele produselor, mărcile, lucrările, documentațiile și materialele aparținând terților rămân supuse propriilor drepturi și condiții. Bibliografia și linkurile nu transferă aceste drepturi sub licența lexiconului.
 
-Redactarea și revizuirea au folosit **asistență AI substanțială**. Această declarație de licențiere nu pretinde drepturi exclusive asupra informațiilor, ideilor, termenilor tehnici, expresiilor uzuale sau fragmentelor pentru care legea nu recunoaște protecție prin drepturi de autor. Aplicarea drepturilor asupra materialelor generate cu AI poate varia între jurisdicții.
+Redactarea și revizuirea au fost asistate de AI; selecția termenilor, deciziile editoriale și corecturile aparțin autorului. Această declarație de licențiere nu pretinde drepturi exclusive asupra informațiilor, ideilor, termenilor tehnici, expresiilor uzuale sau fragmentelor pentru care legea nu recunoaște protecție prin drepturi de autor. Aplicarea drepturilor asupra materialelor generate cu AI poate varia între jurisdicții.
 
 ## 4. Limitări importante
 
@@ -59,3 +59,5 @@ Pentru solicitări de licențiere comercială sau clarificări, folosiți [pagin
 
 ---
 Aceasta este o informare privind regimul de reutilizare, nu o interpretare juridică personalizată. În caz de litigiu sau utilizare comercială complexă, este recomandată consultarea unui specialist.
+
+*Formularea despre asistența AI a fost revizuită pe 17 decembrie 2026; faptele descrise sunt neschimbate.*
