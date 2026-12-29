@@ -1,63 +1,63 @@
 # Licență și drepturi de reutilizare
 
-**Lexiconul agenților AI — ediția a doua**
+**Lexiconul agenților AI, cursul „AI pas cu pas” și Laboratorul AI: ediția a treia**
 
 © 2026 Ovidiu Boticiu. Drepturile de autor se aplică în măsura recunoscută de legislația relevantă.
 
-## Cum poți folosi lexiconul
+## Pe scurt
 
-Lexiconul este gratuit și poate fi consultat de oricine, online sau fără internet.
+Materialele sunt gratuite și pot fi folosite de oricine, online sau fără internet.
 
-- **Îl poți distribui:** poți trimite linkul oricui, fără să ceri permisiunea.
-- **Poți folosi explicațiile:** le poți copia sau adapta în materiale necomerciale, cu menționarea autorului, a sursei, a licenței CC BY-NC 4.0 și a eventualelor modificări.
-- **Pentru utilizare comercială:** este necesar acordul autorului, atunci când legea îl cere.
-- **Codul aplicației:** poate fi consultat public, dar nu este oferit sub o licență de reutilizare.
+- **Textele le poți distribui și folosi**, inclusiv la clasă, în cursuri sau în scop comercial, cu menționarea autorului, a sursei și a licenței CC BY-SA 4.0.
+- **Poți adapta textele** (rescrie, traduce, scurta) și pentru tine. **Dacă faci publică o adaptare**, o publici tot sub CC BY-SA 4.0, ca oricine să o poată folosi mai departe în aceleași condiții.
+- **Codul paginilor** poate fi consultat public, dar nu este oferit sub o licență de reutilizare.
 
-Condițiile complete, limitele și excepțiile sunt prezentate mai jos.
+Condițiile principale, limitele și excepțiile sunt mai jos; textul juridic complet e la legătura oficială.
 
 ---
 
-Acest repository conține **două categorii diferite de material**, cu regimuri de reutilizare diferite. **Licența pentru text nu se extinde automat la codul aplicației.**
+Proiectul de pe GitHub (repository) conține **două categorii diferite de material**, cu regimuri de reutilizare diferite. **Licența pentru text nu se extinde automat la codul paginilor.**
 
-## 1. Conținutul editorial: CC BY-NC 4.0
+## 1. Conținutul editorial: CC BY-SA 4.0
 
-În măsura în care autorul deține drepturi care pot fi licențiate, **textul original al lexiconului** — definiții, explicații „De ce contează”, exemple, scenarii, trasee de învățare, echivalente redactate și materialul explicativ propriu din documentația proiectului — este oferit sub:
+În măsura în care autorul deține drepturi care pot fi licențiate, **textul original** al lexiconului, al cursului și al Laboratorului (definiții, explicații „De ce contează”, exemple, scenarii, trasee de învățare, lecții, exerciții, echivalente redactate și materialul explicativ propriu din documentația proiectului) este oferit sub:
 
-**Creative Commons Attribution–NonCommercial 4.0 International (CC BY-NC 4.0).**
+**Creative Commons Attribution–ShareAlike 4.0 International (CC BY-SA 4.0).**
 
-- [Descrierea oficială CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)
-- [Textul juridic integral al licenței](https://creativecommons.org/licenses/by-nc/4.0/legalcode)
+- [Descrierea oficială CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ro)
+- [Textul juridic integral al licenței](https://creativecommons.org/licenses/by-sa/4.0/legalcode.ro)
 
-Licența permite copierea, redistribuirea și adaptarea **în scopuri necomerciale**, cu atribuirea corespunzătoare a sursei, indicarea modificărilor și trimitere la licență.
+Licența permite copierea, redistribuirea și adaptarea, **inclusiv în scop comercial**, cu trei condiții:
 
-**Licența nu autorizează exploatarea comercială a conținutului licențiat.** Pentru utilizare comercială este necesar un acord separat al titularului drepturilor, în măsura în care acordul este cerut de lege.
+- **Atribuire:** menționezi autorul și sursa (cu adresa ei, pe cât posibil), incluzi licența (sau adresa ei), păstrezi mențiunile primite despre autor, licență și excluderea garanțiilor și arăți dacă ai făcut modificări.
+- **Partajare în condiții identice:** materialul adaptat se distribuie sub CC BY-SA 4.0, o versiune ulterioară a ei sau o licență compatibilă recunoscută de Creative Commons.
+- **Fără restricții suplimentare:** nu adaugi condiții juridice sau măsuri tehnice care i-ar împiedica pe alții să facă ce permite licența.
 
-Exemplu de atribuire: „Lexiconul agenților AI, ediția a doua — Ovidiu Boticiu, CC BY-NC 4.0, https://ovidiuboticiu.github.io/lexicon-ai/ (cu indicarea modificărilor, dacă există).”
+Exemplu de atribuire: „Lexiconul agenților AI, ediția a treia — © 2026 Ovidiu Boticiu, https://ovidiuboticiu.github.io/lexicon-ai/, text sub CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Am scurtat explicația.” Ultima propoziție se scrie doar dacă ai modificat textul și spune ce ai schimbat.
 
-## 2. Codul aplicației: toate drepturile rezervate
+## 2. Codul paginilor: toate drepturile rezervate
 
-**HTML-ul ca structură de aplicație, CSS-ul, JavaScript-ul, logica de căutare și interacțiune și orice alt cod software din repository nu sunt distribuite sub CC BY-NC 4.0 sau sub o licență open-source.**
+**HTML-ul ca structură de aplicație, CSS-ul, JavaScript-ul, codul care implementează căutarea și interacțiunea și orice alt cod din proiect nu sunt distribuite sub CC BY-SA 4.0 sau sub o licență cu sursă deschisă (open-source).**
 
 **© 2026 Ovidiu Boticiu — toate drepturile rezervate, în măsura în care acestea există.**
 
-Repository-ul public permite consultarea sursei și utilizarea site-ului public; nu acordă o licență generală de copiere, redistribuire, modificare sau utilizare a codului în alte aplicații, dincolo de permisiunile conferite de lege și de condițiile obligatorii ale platformei GitHub (inclusiv drepturile de vizualizare și fork aplicabile repository-urilor publice).
+Proiectul public de pe GitHub permite consultarea sursei și utilizarea site-ului public; nu acordă o licență generală de copiere, redistribuire, modificare sau utilizare a codului în alte aplicații, dincolo de permisiunile conferite de lege și de condițiile obligatorii ale platformei GitHub (inclusiv dreptul de a vedea proiectul și de a face o copie proprie pe GitHub (fork), aplicabile proiectelor publice). Fișierele HTML descărcabile ale lexiconului, cursului și Laboratorului pot fi date mai departe întregi și nemodificate, de exemplu elevilor sau cursanților. Textele din ele pot fi extrase și adaptate separat, sub CC BY-SA 4.0.
 
-## 3. Materiale ale terților și conținut creat cu asistență AI
+## 3. Materiale ale terților și asistența AI
 
-Numele produselor, mărcile, lucrările, documentațiile și materialele aparținând terților rămân supuse propriilor drepturi și condiții. Bibliografia și linkurile nu transferă aceste drepturi sub licența lexiconului.
+Numele produselor, mărcile, lucrările, documentațiile și materialele aparținând terților rămân supuse propriilor drepturi și condiții. Bibliografia și linkurile nu transferă aceste drepturi sub licența proiectului.
 
-Redactarea și revizuirea au fost asistate de AI; selecția termenilor, deciziile editoriale și corecturile aparțin autorului. Această declarație de licențiere nu pretinde drepturi exclusive asupra informațiilor, ideilor, termenilor tehnici, expresiilor uzuale sau fragmentelor pentru care legea nu recunoaște protecție prin drepturi de autor. Aplicarea drepturilor asupra materialelor generate cu AI poate varia între jurisdicții.
+Proiectul este independent, asistat de AI: alegerea temelor, deciziile, verificarea și aprobarea fiecărei corecturi aparțin autorului; AI-ul a ajutat la redactare și la audit (detalii în pagina [Cum a fost făcut](https://ovidiuboticiu.github.io/lexicon-ai/cum-a-fost-facut.html)). Această declarație de licențiere nu pretinde drepturi exclusive asupra informațiilor, ideilor, termenilor tehnici, expresiilor uzuale sau fragmentelor pentru care legea nu recunoaște protecție prin drepturi de autor. Aplicarea drepturilor asupra textelor redactate cu asistență AI poate varia între jurisdicții.
 
 ## 4. Limitări importante
 
-- **CC BY-NC 4.0 este irevocabilă** pentru permisiunile deja acordate, cât timp utilizatorii respectă condițiile sale.
-- „Necomercial” are sensul precizat de licența Creative Commons; nu constituie o interdicție universală a oricărui avantaj economic indirect.
+- **CC BY-SA 4.0 este irevocabilă** pentru permisiunile deja acordate, cât timp utilizatorii respectă condițiile sale.
+- **Edițiile anterioare** rămân sub licența cu care au fost publicate (ediția a doua: CC BY-NC 4.0). Licența nouă se aplică ediției a treia și celor următoare.
 - Excepțiile și limitările legale ale dreptului de autor rămân aplicabile.
-- Publicarea sub această licență nu constituie o garanție de protecție împotriva tuturor încălcărilor.
+- Materialele sunt oferite fără garanții; pentru excluderea garanțiilor și limitele răspunderii, vezi secțiunea 5 din CC BY-SA 4.0.
 
-Pentru solicitări de licențiere comercială sau clarificări, folosiți [pagina de semnalări a lexiconului](https://github.com/ovidiuboticiu/lexicon-ai/issues), fără a publica informații confidențiale.
+Pentru clarificări, scrie-mi prin formularul „Scrie-mi” de la sfârșitul paginilor lexiconului, cursului și Laboratorului.
 
 ---
-Aceasta este o informare privind regimul de reutilizare, nu o interpretare juridică personalizată. În caz de litigiu sau utilizare comercială complexă, este recomandată consultarea unui specialist.
 
-*Formularea despre asistența AI a fost revizuită pe 17 decembrie 2026; faptele descrise sunt neschimbate.*
+Aceasta este o informare privind regimul de reutilizare, nu o interpretare juridică personalizată. În caz de litigiu sau de utilizare complexă, este recomandată consultarea unui specialist.

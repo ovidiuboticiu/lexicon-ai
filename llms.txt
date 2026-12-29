@@ -1,6 +1,6 @@
 # Lexiconul agenților AI
 
-> Dicționar bilingv engleză–română despre inteligența artificială și agenții AI: 409 de termeni, fiecare cu definiție, „de ce contează” și termeni înrudiți; mulți au exemplu și sursă. Autor: Ovidiu Boticiu. Textul e protejat de drepturi de autor; condițiile de reutilizare sunt în LICENSE.md.
+> Dicționar bilingv engleză–română despre inteligența artificială și agenții AI: 446 de termeni, fiecare cu definiție, „de ce contează” și termeni înrudiți; mulți au exemplu și sursă. Autor: Ovidiu Boticiu. Textul e protejat de drepturi de autor; condițiile de reutilizare sunt în LICENSE.md.
 
 Fiecare termen are o pagină proprie, la adresa termeni/<id>.html; lista lor completă e în „Toți termenii”. Pentru un termen anume, citește pagina lui (câțiva kilobytes); pagina principală conține tot lexiconul și e mare.
 
@@ -8,9 +8,13 @@ Fiecare termen are o pagină proprie, la adresa termeni/<id>.html; lista lor com
 
 - [Toți termenii](https://ovidiuboticiu.github.io/lexicon-ai/termeni/): lista termenilor, cu echivalentul românesc și legătură spre pagina fiecăruia
 - [Lexiconul complet](https://ovidiuboticiu.github.io/lexicon-ai/): toate intrările, scenariile și traseele de învățare, cu căutare
-- [Licență](https://ovidiuboticiu.github.io/lexicon-ai/LICENSE.md): condițiile de reutilizare și citare
+- [Licență](https://ovidiuboticiu.github.io/lexicon-ai/licenta.html): textele sub CC BY-SA 4.0; condițiile de reutilizare și citare
+- [De unde începi?](https://ovidiuboticiu.github.io/lexicon-ai/start.html): lexiconul, cursul și Laboratorul, cu drumul dintre ele
+- [AI pas cu pas](https://ovidiuboticiu.github.io/ai-pas-cu-pas/): cursul gratuit, 60 de lecții, cu termenii din lexicon
+- [Laboratorul AI](https://ovidiuboticiu.github.io/laboratorul-ai/): 20 de lecții despre cum verifici singur o întrebare despre AI
 
 ## Optional
 
 - [Sitemap](https://ovidiuboticiu.github.io/lexicon-ai/sitemap.xml): toate adresele site-ului
+- [Cum a fost făcut](https://ovidiuboticiu.github.io/lexicon-ai/cum-a-fost-facut.html): cum au fost scrise și verificate textele, limitele
 - [Confidențialitate](https://ovidiuboticiu.github.io/lexicon-ai/confidentialitate.html)

@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Dacă folosești aceste materiale, citează-le astfel."
+type: dataset
+title: "Lexiconul agenților AI, cursul „AI pas cu pas” și Laboratorul AI"
+abstract: "Materiale educaționale în limba română despre inteligența artificială: un lexicon bilingv (engleză–română) cu 446 de termeni, un curs pe trei niveluri (60 de lecții) și un laborator (20 de lecții) în care cititorul învață să verifice singur o întrebare despre AI."
+authors:
+  - family-names: Boticiu
+    given-names: Ovidiu
+version: "ediția a treia"
+license: CC-BY-SA-4.0
+url: "https://ovidiuboticiu.github.io/lexicon-ai/"
+repository-code: "https://github.com/ovidiuboticiu/lexicon-ai"
+keywords:
+  - inteligență artificială
+  - agenți AI
+  - lexicon
+  - glosar
+  - curs
+  - educație
+  - limba română

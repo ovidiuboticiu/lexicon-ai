@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Cum au fost scrise și verificate Lexiconul agenților AI, cursul „AI pas cu pas” și Laboratorul AI: audituri, verificări automate, test cu oameni, limite.">
+<title>Cum a fost făcut · Lexiconul agenților AI</title>
+<style>
+:root{color-scheme:light;--bg:#f7f8fb;--paper:#fff;--ink:#232936;--muted:#526174;--accent:#1f4e9b;--line:#d8dee8}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#14171d;--paper:#1c2028;--ink:#dde2ea;--muted:#afbac9;--accent:#a9c4f2;--line:#394254}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:800px;margin:32px auto 64px;padding:28px 30px;background:var(--paper);border:1px solid var(--line);border-radius:14px}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(29px,5vw,42px);line-height:1.15;margin:16px 0 10px}
+h2{font-size:21px;line-height:1.3;margin-top:30px}
+p,ul{margin:12px 0}
+li{margin:4px 0}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.small{font-size:14px;color:var(--muted)}
+footer{border-top:1px solid var(--line);margin-top:32px;padding-top:16px}
+@media(max-width:620px){main{margin:0;padding:24px 18px 44px;border:0;border-radius:0}}
+@media print{body{background:#fff;color:#111}main{border:0;margin:0;padding:0}a{color:#111}}
+</style>
+</head>
+<body>
+<main>
+<nav aria-label="Înapoi la lexicon"><a href="index.html">← Înapoi la Lexiconul agenților AI</a></nav>
+<h1>Cum a fost făcut</h1>
+<p>Lexiconul agenților AI, cursul „AI pas cu pas” și Laboratorul AI sunt un proiect independent, asistat de AI: alegerea temelor, deciziile, verificarea și aprobarea fiecărei corecturi aparțin autorului, Ovidiu Boticiu.</p>
+<h2>Ce conține</h2>
+<ul>
+<li><strong>Lexiconul:</strong> 446 de termeni din inteligența artificială și din lumea agenților AI, în engleză și română, cu definiție și explicație practică; 429 au și exemplu. În plus, trasee și scenarii.</li>
+<li><strong>Cursul „AI pas cu pas”:</strong> 3 niveluri, 12 module, 60 de lecții, fiecare cu exercițiu și verificare.</li>
+<li><strong>Laboratorul AI:</strong> 4 module, 20 de lecții, în care înveți să verifici singur o întrebare despre AI, de la observație la concluzie.</li>
+</ul>
+<h2>Cum a fost scris</h2>
+<p>Textele au fost redactate cu ajutorul lui Claude, după planul și cerințele autorului. Fiecare lecție respectă câteva reguli fixe:</p>
+<ul>
+<li>la fiecare exercițiu, un singur răspuns e corect, iar lecția îți dă tot ce trebuie ca să-l alegi;</li>
+<li>variantele greșite sunt greșeli pe care le fac de obicei începătorii, nu capcane;</li>
+<li>la întrebarea de început și la verificarea de la final, răspunsul corect nu e cel mai lung și nu stă mereu pe același loc;</li>
+<li>exemplele din lecții sunt inventate, iar paginile spun asta; nicio lecție nu prezintă ca real un rezultat de cercetare care nu există.</li>
+</ul>
+<h2>Cum a fost verificat</h2>
+<p><strong>Audituri.</strong> Fiecare parte a fost verificată de cel puțin două sisteme AI diferite, fiecare într-o conversație separată: în ultimele luni, ChatGPT și Codex, iar la început și alte sisteme (între ele DeepSeek, Mistral, ERNIE, Gemini și Qwen). Auditorii au primit aceeași regulă: să raporteze doar probleme reale, cu același prag pentru „e greșit” și pentru „e corect”, și să spună ce dovadă le-ar contrazice constatarea. Fiecare constatare a fost verificată înainte de a fi luată în seamă; o corectură a intrat în text doar după aprobarea autorului. Multe constatări au fost respinse, cu motivul scris.</p>
+<p><strong>Verificări automate.</strong> La fiecare schimbare rulează 16 verificări: legăturile, cheile exercițiilor, calculele din Laborator, regulile de securitate ale paginilor, funcționarea pe telefon și pe calculator, fișierele descărcabile și accesibilitatea pentru cititoarele de ecran.</p>
+<p><strong>Citire și test cu oameni.</strong> Autorul a citit integral lexiconul, cursul și Laboratorul. Trei persoane au parcurs lecții din curs și din Laborator; pe parcurs, unele au trimis capturi de ecran cu ce li s-a părut în neregulă, iar acestea au fost verificate și corectate unde era cazul. La final, toate trei au spus că n-au găsit nimic în neregulă.</p>
+<h2>Limite</h2>
+<p>Nu există o verificare făcută de specialiști umani în AI sau în pedagogie, iar auditurile cu AI nu o înlocuiesc. Textele pot conține încă erori sau formulări imprecise. Proiectul e un material educațional, nu un standard oficial de terminologie. Intrările despre produse și cele cu aspecte juridice descriu situația de la data ediției și se pot schimba.</p>
+<p>Dacă găsești o greșeală, scrie-mi prin formularul „Scrie-mi” de la sfârșitul paginilor lexiconului, cursului și Laboratorului; fiecare semnalare ajută ediția următoare.</p>
+<h2>Unelte</h2>
+<ul>
+<li><strong>Claude</strong> (Anthropic): redactarea textelor și a codului paginilor, aplicarea corecturilor aprobate.</li>
+<li><strong>ChatGPT și Codex</strong> (OpenAI): audituri.</li>
+<li><strong>GitHub Pages:</strong> găzduirea site-ului.</li>
+<li><strong>Formspree:</strong> transmiterea mesajelor din formularul „Scrie-mi”.</li>
+</ul>
+<p>Paginile funcționează fără cont, fără cookie-uri și fără statistici de trafic. Detalii în pagina <a href="confidentialitate.html">Confidențialitate</a>.</p>
+<footer><a href="index.html">Înapoi la lexicon</a><p class="ss-nav"><a href="https://ovidiuboticiu.github.io/lexicon-ai/">Lexiconul agenților AI</a> · <a href="https://ovidiuboticiu.github.io/ai-pas-cu-pas/">AI pas cu pas</a> · <a href="https://ovidiuboticiu.github.io/laboratorul-ai/">Laboratorul AI</a> · <a href="https://ovidiuboticiu.github.io/lexicon-ai/start.html">De unde începi?</a> · <a href="https://ovidiuboticiu.github.io/lexicon-ai/cum-a-fost-facut.html">Cum a fost făcut</a> · <a href="https://ovidiuboticiu.github.io/lexicon-ai/licenta.html">Licență</a> · <a href="https://ovidiuboticiu.github.io/lexicon-ai/confidentialitate.html">Confidențialitate</a> · <a href="https://ovidiuboticiu.github.io/">Ovidiu Boticiu – experimente AI</a> · © Ovidiu Boticiu</p></footer>
+</main>
+</body>
+</html>
