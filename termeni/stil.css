@@ -80,6 +80,7 @@ html[data-text="foarte-mare"]{zoom:1.25}
 #search:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(31,78,155,.18)}
 #clear{border:1px solid var(--line);border-radius:9px;background:var(--field);color:var(--muted);padding:10px 12px;cursor:pointer}
 .status{margin-top:4px;min-height:20px;font-size:13px;color:var(--muted)}
+.din-bar{margin:2px 0 0;font-size:15px;font-weight:650}
 /* Numărul rezultatelor rămâne disponibil asistiv, dar nu apare tăiat sub listă. */
 .search-wrap.has-suggestions .status{opacity:0}
 .suggestions{display:none;position:absolute;left:0;right:0;top:calc(100% + 4px);z-index:50;max-height:min(52vh,340px);overflow-y:auto;background:var(--paper);border:1px solid var(--line);border-radius:10px;box-shadow:var(--shadow)}

@@ -3,7 +3,7 @@
 <html lang="ro">
 <head>
 <meta charset="utf-8"/>
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-w/JPC4NW3MLCLwaWROMLN8DPdsl9b4VAMBddCWpdZOw=' 'sha256-wBohQkXgH0oaRe0Yo3LeTK3NvbTq25PkKUID9N5hMWk=' 'sha256-2EEaxsYE3HYll+zr3KjjGkfQa3UimtbK/O6R5wPyFnA=' 'sha256-+CcHt1+CLlqfq148NyMGjJZOABzzUYK+qCmNyKXDLrA=' 'sha256-cGXe+sHocmoutQR8peVYxoYG5R+RRW57dZ2RFDytgto=' 'sha256-1RHMcPDgLoH1qhGx+uNKN7DBNoofJZBOmVS8KOO4ti0='; style-src 'unsafe-inline'; img-src data:; connect-src https://formspree.io; object-src 'none'; base-uri 'none'; form-action https://formspree.io"/>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-w/JPC4NW3MLCLwaWROMLN8DPdsl9b4VAMBddCWpdZOw=' 'sha256-wBohQkXgH0oaRe0Yo3LeTK3NvbTq25PkKUID9N5hMWk=' 'sha256-mk1C25xhaFF0rDdWbYisMpDH7++gKXDbiOf8jRWDwQY=' 'sha256-+CcHt1+CLlqfq148NyMGjJZOABzzUYK+qCmNyKXDLrA=' 'sha256-cGXe+sHocmoutQR8peVYxoYG5R+RRW57dZ2RFDytgto=' 'sha256-1RHMcPDgLoH1qhGx+uNKN7DBNoofJZBOmVS8KOO4ti0='; style-src 'unsafe-inline'; img-src data:; connect-src https://formspree.io; object-src 'none'; base-uri 'none'; form-action https://formspree.io"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Dicționar AI în română (EN–RO) · Lexiconul agenților AI · ediția a treia</title>
 <meta content="Dicționar AI explicat în română: 446 de termeni EN–RO, de la noțiunile de bază până la agenți AI, cu exemple, trasee de învățare și scenarii. Funcționează și offline." name="description"/>
@@ -97,6 +97,7 @@ html[data-text="foarte-mare"]{zoom:1.25}
 #search:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(31,78,155,.18)}
 #clear{border:1px solid var(--line);border-radius:9px;background:var(--field);color:var(--muted);padding:10px 12px;cursor:pointer}
 .status{margin-top:4px;min-height:20px;font-size:13px;color:var(--muted)}
+.din-bar{margin:2px 0 0;font-size:15px;font-weight:650}
 /* Numărul rezultatelor rămâne disponibil asistiv, dar nu apare tăiat sub listă. */
 .search-wrap.has-suggestions .status{opacity:0}
 .suggestions{display:none;position:absolute;left:0;right:0;top:calc(100% + 4px);z-index:50;max-height:min(52vh,340px);overflow-y:auto;background:var(--paper);border:1px solid var(--line);border-radius:10px;box-shadow:var(--shadow)}
@@ -451,6 +452,7 @@ document.addEventListener('DOMContentLoaded',function(){mo.disconnect();all();})
 </div></div></div>
 </div>
 <div aria-live="polite" class="status" id="status" role="status">Căutarea și butoanele nu funcționează în această previzualizare. Deschide lexiconul într-un browser sau folosește versiunea online.</div>
+<p class="din-bar" id="dinBar" hidden><a href="#"></a></p>
 </div>
 </div>
 <header class="hero">
@@ -1519,6 +1521,10 @@ document.addEventListener('DOMContentLoaded',function(){mo.disconnect();all();})
 
   let savedLevel='';try{savedLevel=localStorage.getItem('lexicon-level')||'';}catch(_){}
   if(!levelInputs.some(r=>r.value===savedLevel))savedLevel='';
+  // Venit de pe cuprinsul cursului sau al Laboratorului (…/lexicon-ai/?din=curs): rândul de sus duce înapoi acolo.
+  try{const d=new URLSearchParams(location.search).get('din'),bar=document.getElementById('dinBar'),S='https://ovidiuboticiu.github.io/';
+    const W={curs:[S+'ai-pas-cu-pas/','← Înapoi la cursul „AI pas cu pas”'],lab:[S+'laboratorul-ai/','← Înapoi la Laboratorul AI']}[d];
+    if(bar&&W&&Object.prototype.hasOwnProperty.call({curs:1,lab:1},d)){bar.firstChild.href=W[0];bar.firstChild.textContent=W[1];bar.hidden=false;}}catch(_){}
   updateWhy();setLevel(savedLevel,false);toolbarOffset();updateBackButton();
   // Venit din căutarea comună (cuprinsul cursului, al Laboratorului, „De unde începi?”): …/lexicon-ai/?q=cuvânt
   let fromQ='';try{fromQ=(new URLSearchParams(location.search).get('q')||'').trim().slice(0,80);}catch(_){}
