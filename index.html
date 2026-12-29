@@ -3,7 +3,7 @@
 <html lang="ro">
 <head>
 <meta charset="utf-8"/>
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-w/JPC4NW3MLCLwaWROMLN8DPdsl9b4VAMBddCWpdZOw=' 'sha256-wBohQkXgH0oaRe0Yo3LeTK3NvbTq25PkKUID9N5hMWk=' 'sha256-2cyezkf3Ar3xOh7wHz5Ob1XC2DBzfvHjFRQA03VJe74=' 'sha256-+CcHt1+CLlqfq148NyMGjJZOABzzUYK+qCmNyKXDLrA=' 'sha256-cGXe+sHocmoutQR8peVYxoYG5R+RRW57dZ2RFDytgto=' 'sha256-1RHMcPDgLoH1qhGx+uNKN7DBNoofJZBOmVS8KOO4ti0='; style-src 'unsafe-inline'; img-src data:; connect-src https://formspree.io; object-src 'none'; base-uri 'none'; form-action https://formspree.io"/>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-w/JPC4NW3MLCLwaWROMLN8DPdsl9b4VAMBddCWpdZOw=' 'sha256-wBohQkXgH0oaRe0Yo3LeTK3NvbTq25PkKUID9N5hMWk=' 'sha256-2EEaxsYE3HYll+zr3KjjGkfQa3UimtbK/O6R5wPyFnA=' 'sha256-+CcHt1+CLlqfq148NyMGjJZOABzzUYK+qCmNyKXDLrA=' 'sha256-cGXe+sHocmoutQR8peVYxoYG5R+RRW57dZ2RFDytgto=' 'sha256-1RHMcPDgLoH1qhGx+uNKN7DBNoofJZBOmVS8KOO4ti0='; style-src 'unsafe-inline'; img-src data:; connect-src https://formspree.io; object-src 'none'; base-uri 'none'; form-action https://formspree.io"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Dicționar AI în română (EN–RO) · Lexiconul agenților AI · ediția a treia</title>
 <meta content="Dicționar AI explicat în română: 446 de termeni EN–RO, de la noțiunile de bază până la agenți AI, cu exemple, trasee de învățare și scenarii. Funcționează și offline." name="description"/>
@@ -1464,7 +1464,7 @@ document.addEventListener('DOMContentLoaded',function(){mo.disconnect();all();})
   let popFrom=null;
   function openPop(entry,link){
     const c=entry.cloneNode(true);
-    c.removeAttribute('id');c.classList.remove('target');
+    c.removeAttribute('id');c.classList.remove('target');c.hidden=false;  // căutarea sau nivelul pot ascunde intrarea în pagină, nu și în casetă
     c.querySelectorAll('.copy-link,.entry-related,.entry-sources,.entry-scenarios,.entry-course').forEach(n=>n.remove());
     c.querySelectorAll('a.term-crosslink').forEach(a=>{const t=document.createElement('span');t.textContent=a.textContent;a.replaceWith(t);});
     c.querySelectorAll('[id]').forEach(n=>n.removeAttribute('id'));
