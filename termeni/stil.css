@@ -286,7 +286,8 @@ body.why-hidden .entry .why{display:none!important}
 
 /* ---------- Subsol și buton „Sus” ---------- */
 footer{max-width:980px;margin:0 auto;padding:0 22px 42px;font-size:13px;color:var(--muted)}
-.editorial-info{margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
+.editorial-info{margin-top:12px;padding-top:12px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+.start-map{margin:4px 0 14px;font-size:15px}.start-map a{font-weight:600}
 .editorial-info summary{width:fit-content;cursor:pointer;color:var(--accent);font-weight:600}
 .editorial-info p{margin:12px 0 0}
 .back-to-top{position:fixed;right:24px;bottom:26px;z-index:22;padding:10px 17px;border:0;border-radius:999px;background:var(--accent);color:var(--on-accent);font-size:15px;font-weight:700;box-shadow:0 6px 20px rgba(0,0,0,.25);cursor:pointer}
